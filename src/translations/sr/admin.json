@@ -9,7 +9,8 @@
     "purchaseImport": "Uvoz nabavke",
     "website": "Web sajt",
     "orders": "Porudžbine",
-    "drinks": "Pića"
+    "drinks": "Pića",
+    "proformaPdf": "Predračun - PDF"
   },
   "tabs": {
     "label": "Delovi stranice kompanije",
