@@ -11,7 +11,8 @@
       "companies": "Companies",
       "users": "Users",
       "features": "Features",
-      "requests": "Requests"
+      "requests": "Requests",
+      "profile": "Profile"
     }
   },
   "welcome": "Welcome, {{name}}.",

@@ -7,6 +7,7 @@ import UsersPage from '@/src/pages/users/UsersPage'
 import FeaturesPage from '@/src/pages/features/FeaturesPage'
 import FeaturePage from '@/src/pages/features/FeaturePage'
 import RequestsPage from '@/src/pages/requests/RequestsPage'
+import ProfilePage from '@/src/pages/profile/ProfilePage'
 import NotFoundPage from '@/src/pages/not-found/NotFoundPage'
 import ProtectedRoute from './ProtectedRoute'
 
@@ -58,6 +59,14 @@ const AppRoutes = () => (
       element={
         <ProtectedRoute>
           <RequestsPage />
+        </ProtectedRoute>
+      }
+    />
+    <Route
+      path={ROUTE_NAMES.profile}
+      element={
+        <ProtectedRoute>
+          <ProfilePage />
         </ProtectedRoute>
       }
     />

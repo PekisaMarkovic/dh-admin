@@ -11,7 +11,8 @@
       "companies": "Kompanije",
       "users": "Korisnici",
       "features": "Funkcionalnosti",
-      "requests": "Zahtevi"
+      "requests": "Zahtevi",
+      "profile": "Profil"
     }
   },
   "welcome": "Dobrodošli, {{name}}.",

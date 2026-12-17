@@ -6,5 +6,6 @@ export const ROUTE_NAMES = {
   features: '/features',
   feature: '/features/:featureId',
   requests: '/requests',
+  profile: '/profile',
   notFound: '/not-found',
 }

@@ -69,5 +69,6 @@
     "purchase_parsed": "The AI read \"{{title}}\": {{lines}} lines, check them and add them to the stock",
     "purchase_failed": "The AI could not read \"{{title}}\", try again or with a clearer picture",
     "purchase_applied": "Added to the stock from \"{{title}}\": {{units}} pcs of {{products}} products ({{items}})"
-  }
+  },
+  "required": "This field is required."
 }

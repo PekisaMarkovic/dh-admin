@@ -4,6 +4,8 @@ import { useApi } from '@/src/hooks/use-api'
 import { User } from '@/src/interfaces'
 
 type UpdateProfileBody = {
+  firstName?: string
+  lastName?: string
   language?: string
   phoneNumber?: string | null
   dateOfBirth?: string | null

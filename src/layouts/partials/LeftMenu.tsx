@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { useProfileQuery } from '@/src/hooks/queries/use-user-queries'
 import NavigationLink from '@/src/components/core/navigation/NavigationLink'
 import Heading from '@/src/components/core/typography/Heading'
 import Paragraph from '@/src/components/core/typography/Paragraph'
@@ -27,7 +28,10 @@ const LeftMenu = () => {
   const showError = useErrorToast()
   const { logOut } = useAuthService()
   const { user } = useAppSelector(selectAuthUser)
-  const fullName = user ? `${user.firstName} ${user.lastName}` : ''
+  // the token keeps the name from the log in, the profile has the current one
+  const { data: profile } = useProfileQuery()
+  const name = profile ?? user
+  const fullName = name ? `${name.firstName} ${name.lastName}` : ''
 
   // only an attribute and storage: the styles do the rest, nothing has to render again
   const toggleTheme = () => {
@@ -74,13 +78,13 @@ const LeftMenu = () => {
 
       {user && (
         <div className="shrink-0 px-5 py-4 flex flex-col gap-y-3 border-t-1 border-t-lighy-grey border-solid">
-          <div className="flex items-center gap-x-3 min-w-0">
-            <Avatar name={fullName} />
+          <Link to={ROUTE_NAMES.profile} title={t('g:profile')} className="flex items-center gap-x-3 min-w-0 rounded-md hover:opacity-80">
+            <Avatar name={fullName} src={profile?.image?.url} />
             <div className="min-w-0">
               <Paragraph text={fullName} size="sm" weight="medium" color="black" className="truncate" />
               <Paragraph text={user.email} color="grey" className="truncate" />
             </div>
-          </div>
+          </Link>
           <div className="flex items-center justify-between gap-x-3">
             <LanguageSelect />
             <div className="flex gap-x-2">

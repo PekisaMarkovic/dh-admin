@@ -14,4 +14,4 @@ export const LEFT_SIDE_MENU_LINKS: IMenuLink[] = [
   { text: 'requests', icon: 'Mail', link: ROUTE_NAMES.requests },
 ]
 
-export const TOP_MENU_LINKS_FOR_TRANSLATIONS = LEFT_SIDE_MENU_LINKS.map((e) => e.link)
+export const TOP_MENU_LINKS_FOR_TRANSLATIONS = [...LEFT_SIDE_MENU_LINKS.map((e) => e.link), ROUTE_NAMES.profile]
