@@ -72,7 +72,13 @@
     "edit": "Izmena korisnika",
     "restore": "Vrati",
     "deleteTitle": "Brisanje korisnika",
-    "deleteConfirm": "Obrisati {{email}}? Više neće moći da se prijavi."
+    "deleteConfirm": "Obrisati {{email}}? Više neće moći da se prijavi.",
+    "firstNamePlh": "Unesite ime",
+    "lastNamePlh": "Unesite prezime",
+    "emailPlh": "Unesite e-poštu",
+    "phonePlh": "Unesite telefon",
+    "rolePlh": "Izaberite ulogu",
+    "companyPlh": "Izaberite kompaniju"
   },
   "features": {
     "title": "Funkcionalnosti",

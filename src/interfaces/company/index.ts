@@ -13,6 +13,7 @@ export interface ICompany {
   invoiceName: string | null
   bankAccount: string
   logoImage?: { url: string } | null
+  isMain?: boolean
   createdAt: string
 }
 

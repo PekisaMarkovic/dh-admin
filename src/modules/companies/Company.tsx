@@ -1,3 +1,4 @@
+import MainMark from '@/src/components/company/MainMark'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router-dom'
 import TabBar from '@/src/components/core/navigation/TabBar'
@@ -79,7 +80,8 @@ const Company = ({ companyId }: { companyId: number }) => {
         <DataSection
           title={t('company:info.title')}
           element={
-            <div className="mb-6">
+            <div className="mb-6 flex items-center gap-3">
+              {company?.isMain && <MainMark />}
               <MainButton text={t('g:button.edit')} variant="alternative" size="medium" disabled={!company} onClick={handleEdit} />
             </div>
           }

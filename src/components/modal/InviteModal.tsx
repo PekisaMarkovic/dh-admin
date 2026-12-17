@@ -13,7 +13,7 @@ import { removeModal, selectModal } from '@/src/state/shared/modal'
 import { INVITE_VALIDATION } from '@/src/validations/inventory/invite'
 
 const InviteModal = () => {
-  const { t } = useTranslation(['company', 'g'])
+  const { t } = useTranslation(['admin', 'company', 'g'])
   const run = useAction()
   const { invite } = useAdminService()
   const dispatch = useAppDispatch()
@@ -44,6 +44,7 @@ const InviteModal = () => {
             <SingleSelect
               isRequired
               name="company"
+              placeholder={t('admin:users.companyPlh')}
               label={t('company:invite.company')}
               options={companies.map((c) => ({ id: String(c.companyId), value: String(c.companyId), name: c.name }))}
             />

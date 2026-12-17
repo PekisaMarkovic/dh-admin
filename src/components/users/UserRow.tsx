@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import MainMark from '@/src/components/company/MainMark'
 import Paragraph from '@/src/components/core/typography/Paragraph'
 import ClampedText from '@/src/components/core/typography/ClampedText'
 import Badge from '@/src/components/core/indicators/Badge'
@@ -17,7 +18,7 @@ const UserRow = ({ user, dropdownOptions }: Props) => {
   const roleKey = getRoleTranslationKey(user.roles)
 
   return (
-    <DefaultTableRowContainer cols={5} dropdownOptions={dropdownOptions}>
+    <DefaultTableRowContainer cols={5} isCentered dropdownOptions={dropdownOptions}>
       <TableCell isTitle label={t('admin:users.name')}>
         <ClampedText text={`${user.firstName} ${user.lastName}`} />
       </TableCell>
@@ -25,7 +26,10 @@ const UserRow = ({ user, dropdownOptions }: Props) => {
         <ClampedText text={user.email} />
       </TableCell>
       <TableCell label={t('admin:users.company')}>
-        <Paragraph text={user.company?.name || '-'} size="sm" color="black" />
+        <div className="flex items-center gap-2 min-w-0">
+          <Paragraph text={user.company?.name || '-'} size="sm" color="black" />
+          {user.company?.isMain && <MainMark />}
+        </div>
       </TableCell>
       <TableCell label={t('admin:users.role')}>
         <Paragraph text={roleKey ? t(roleKey) : '-'} size="sm" color="black" />

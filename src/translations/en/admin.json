@@ -72,7 +72,13 @@
     "edit": "Edit user",
     "restore": "Restore",
     "deleteTitle": "Delete user",
-    "deleteConfirm": "Delete {{email}}? They will not be able to sign in."
+    "deleteConfirm": "Delete {{email}}? They will not be able to sign in.",
+    "firstNamePlh": "Enter first name",
+    "lastNamePlh": "Enter last name",
+    "emailPlh": "Enter email",
+    "phonePlh": "Enter phone",
+    "rolePlh": "Select a role",
+    "companyPlh": "Select a company"
   },
   "features": {
     "title": "Features",

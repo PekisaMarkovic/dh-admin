@@ -47,11 +47,25 @@ const UserModal = () => {
     <FormProvider {...methods}>
       <form onSubmit={methods.handleSubmit(onSubmit)} className="w-[480px] max-w-full flex flex-col gap-y-4">
         <Heading text={t('admin:users.edit')} variant="2" size="base" color="black" />
-        <InputText isRequired name="firstName" initValue={user.firstName} label={t('admin:users.firstName')} />
-        <InputText isRequired name="lastName" initValue={user.lastName} label={t('admin:users.lastName')} />
-        <InputText isRequired name="email" initValue={user.email} label={t('admin:users.email')} />
-        <InputText name="phoneNumber" initValue={user.phoneNumber ?? ''} label={t('admin:users.phone')} />
-        {topRole !== RoleEnums.SUPER_ADMIN && <SingleSelect name="role" initValue={role} label={t('admin:users.role')} options={roles} />}
+        <InputText
+          isRequired
+          name="firstName"
+          placeholder={t('admin:users.firstNamePlh')}
+          initValue={user.firstName}
+          label={t('admin:users.firstName')}
+        />
+        <InputText
+          isRequired
+          name="lastName"
+          placeholder={t('admin:users.lastNamePlh')}
+          initValue={user.lastName}
+          label={t('admin:users.lastName')}
+        />
+        <InputText isRequired name="email" placeholder={t('admin:users.emailPlh')} initValue={user.email} label={t('admin:users.email')} />
+        <InputText name="phoneNumber" placeholder={t('admin:users.phonePlh')} initValue={user.phoneNumber ?? ''} label={t('admin:users.phone')} />
+        {topRole !== RoleEnums.SUPER_ADMIN && (
+          <SingleSelect name="role" placeholder={t('admin:users.rolePlh')} initValue={role} label={t('admin:users.role')} options={roles} />
+        )}
 
         <div className="flex justify-end gap-x-4 pt-2">
           <MainButton text={t('g:button.cancel')} variant="alternative" size="medium" onClick={handleClose} />

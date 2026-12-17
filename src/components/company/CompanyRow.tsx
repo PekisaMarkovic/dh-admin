@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import MainMark from '@/src/components/company/MainMark'
 import Paragraph from '@/src/components/core/typography/Paragraph'
 import ClampedText from '@/src/components/core/typography/ClampedText'
 import DefaultTableRowContainer from '@/src/components/table/DefaultTableRowContainer'
@@ -16,7 +17,7 @@ const CompanyRow = ({ company, onClick }: Props) => {
   const { t } = useTranslation(['company'])
 
   return (
-    <DefaultTableRowContainer cols={4} onRowClick={onClick}>
+    <DefaultTableRowContainer cols={4} isCentered onRowClick={onClick}>
       <TableCell isTitle label={t('company:info.name')}>
         <div className="flex items-center gap-x-3 min-w-0">
           <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-md border-1 border-solid border-lighy-grey">
@@ -26,7 +27,10 @@ const CompanyRow = ({ company, onClick }: Props) => {
               <span className="text-xs font-bold text-black">{extractFirstLetters(company.name).slice(0, 3)}</span>
             )}
           </div>
-          <ClampedText text={company.name} />
+          <div className="min-w-0 md:-mr-4">
+            <ClampedText text={company.name} />
+          </div>
+          {company.isMain && <MainMark />}
         </div>
       </TableCell>
       <TableCell label={t('company:info.city')}>

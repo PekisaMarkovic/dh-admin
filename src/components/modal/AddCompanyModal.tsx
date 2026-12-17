@@ -40,7 +40,7 @@ const AddCompanyModal = () => {
           <Paragraph text={t('admin:features.allHaveIt')} size="sm" color="grey" />
         ) : (
           <>
-            <SingleSelect isRequired name="company" label={t('admin:features.company')} options={options} />
+            <SingleSelect isRequired name="company" placeholder={t('admin:users.companyPlh')} label={t('admin:features.company')} options={options} />
             <MainButton text={t('admin:features.addCompany')} variant="contained" size="medium" htmlType="submit" />
           </>
         )}
