@@ -1,0 +1,304 @@
+{
+  "categories": {
+    "picked": "Picked categories",
+    "empty": "Add at least one category.",
+    "none": "You have no categories. Create one, then add it here.",
+    "noProducts": "No drinks, not shown on the site",
+    "titlePlaceholder": "e.g. Pick a category",
+    "up": "Move up",
+    "down": "Move down",
+    "remove": "Remove the category"
+  },
+  "faq": {
+    "question": "Question",
+    "answer": "Answer",
+    "questionPlaceholder": "e.g. Do you deliver?",
+    "answerPlaceholder": "e.g. Yes, we deliver in Loznica.",
+    "titlePlaceholder": "e.g. Frequently asked questions",
+    "add": "Add a question",
+    "up": "Move up",
+    "down": "Move down",
+    "remove": "Remove the question"
+  },
+  "notEnabled": "Your company has no website.",
+  "tabs": {
+    "label": "Pages of the site",
+    "general": "General info",
+    "contacts": "Messages"
+  },
+  "save": "Save",
+  "saved": "Changes saved.",
+  "keyLabel": "Site key (ACCESS_KEY)",
+  "keyHint": "The site uses this value to know which company it belongs to. Copy it into the settings of the site.",
+  "copy": "Copy",
+  "copied": "The key was copied.",
+  "general": {
+    "title": "General info",
+    "subtitle": "The data shown across the whole site: header, contact and footer.",
+    "name": "Name",
+    "namePlh": "e.g. Your store name",
+    "city": "City",
+    "cityPlh": "e.g. Belgrade",
+    "address": "Place (address)",
+    "addressPlh": "e.g. Bulevar kralja Aleksandra 73",
+    "phone": "Phone number",
+    "phonePlh": "e.g. +381 11 345 6789",
+    "instagram": "Instagram address",
+    "instagramPlh": "https://www.instagram.com/your_account",
+    "workingHours": "Opening hours",
+    "workingHoursPlh": "Monday: 07:00-19:00\nTuesday: 07:00-19:00\nWednesday: 07:00-19:00\nThursday: 07:00-19:00\nFriday: 07:00-19:00\nSaturday: 08:00-15:00\nSunday: closed"
+  },
+  "fields": {
+    "title": "Title",
+    "subtitle": "Subtitle",
+    "text": "Text",
+    "buttonText": "Button text",
+    "paragraph1": "First paragraph",
+    "paragraph2": "Second paragraph",
+    "showButton": "Show the button"
+  },
+  "featured": {
+    "title": "Featured from our offer",
+    "subtitle": "The title of the section with drinks on the home page and the drinks it shows.",
+    "picked": "Picked drinks",
+    "pickedEmpty": "No drink is picked. Pick an even number of drinks (2, 4, 6, 8 or 10).",
+    "pickedLimit": "At most {{max}} drinks.",
+    "search": "Pick a drink from the list or search for it",
+    "add": "Add",
+    "remove": "Remove",
+    "up": "Move up",
+    "down": "Move down",
+    "noResults": "No drinks for this search.",
+    "pickedRequired": "Pick at least one featured drink.",
+    "added": "Added",
+    "loading": "Loading…",
+    "firstProducts": "The first drinks of the menu, type to search",
+    "pickedOdd": "The number of drinks has to be even (2, 4, 6, 8 or 10) because the site shows them in pairs: add one more or remove one."
+  },
+  "image": {
+    "hero": "Background picture",
+    "story": "Picture",
+    "logo": "Logo",
+    "choose": "Choose picture",
+    "change": "Change picture",
+    "remove": "Remove picture",
+    "uploaded": "The picture was saved.",
+    "removed": "The picture was removed.",
+    "tooBig": "The picture is bigger than {{maxMb}} MB.",
+    "notImage": "Choose a JPG, PNG or WebP picture.",
+    "noImage": "No picture",
+    "hintHero": "Best: a wide picture of 1920 × 1080 px (16:9), the important part in the middle because it is cropped at the sides on a phone. JPG, PNG or WebP, up to {{maxMb}} MB. Saved as an optimized WebP, at most 2000 px.",
+    "hintStory": "Best: a picture of 1200 × 900 px (4:3). JPG, PNG or WebP, up to {{maxMb}} MB. Saved as an optimized WebP, at most 1200 px.",
+    "hintLogo": "Best: a transparent background, about 600 × 200 px. PNG or WebP, up to {{maxMb}} MB. Saved as an optimized WebP, at most 600 px.",
+    "required": "The picture is required.",
+    "info": "Picture",
+    "open": "Open the picture in full size",
+    "og": "Sharing picture",
+    "hintOg": "Best: 1200 × 630 px (ratio 1.91:1), the main content in the middle. JPG, PNG or WebP, up to {{maxMb}} MB. Saved as an optimized WebP.",
+    "hintInfo": "Best: an upright picture of 960 × 1200 px (4:5). JPG, PNG or WebP, up to {{maxMb}} MB. Saved as an optimized WebP, at most 1200 px.",
+    "map": "Picture of the map (optional)",
+    "mapSubtitle": "The Google map loads on the site only after the visitor accepts the cookies. Until then this picture is shown, without it a drawn map.",
+    "hintMap": "E.g. a screenshot of Google Maps with your location, about 1200 × 900 px (4:3). JPG, PNG or WebP, up to {{maxMb}} MB."
+  },
+  "contacts": {
+    "title": "Who contacted you",
+    "subtitle": "The messages visitors sent through the contact form of the site, newest first.",
+    "date": "Date",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "message": "Message",
+    "empty": "Nobody has sent a message yet.",
+    "noMessage": "No message"
+  },
+  "status": {
+    "draft": "In progress (draft)",
+    "published": "Published"
+  },
+  "publish": {
+    "title": "Publishing the site",
+    "draftText": "The site is a draft: visitors see a \"coming soon\" page and the site is hidden from Google. When you fill in the general info and everything on the published pages you can publish it.",
+    "publishedText": "The site is published and visible to everyone.",
+    "publishedAt": "Published: {{date}}",
+    "button": "Publish site",
+    "unpublish": "Back to draft",
+    "published": "The site was published.",
+    "unpublished": "The site is a draft again.",
+    "missingTitle": "Still missing:",
+    "complete": "Everything is filled in, you can publish the site.",
+    "incompletePublished": "The site is published, but something is missing:",
+    "confirmUnpublishTitle": "Take the site back to a draft?",
+    "confirmUnpublishMessage": "Visitors will see a \"coming soon\" page instead of the site and Google will not show it until you publish it again."
+  },
+  "missing": {
+    "general": {
+      "name": "Name",
+      "city": "City",
+      "address": "Place (address)",
+      "phone": "Phone number",
+      "instagram": "Instagram address",
+      "workingHours": "Opening hours",
+      "logo": "Logo"
+    },
+    "pageSeo": "{{title}} (SEO)",
+    "page": {
+      "seoTitle": "Title",
+      "seoDescription": "Description",
+      "seoImage": "Picture for sharing"
+    },
+    "section": {
+      "categories": "At least one category",
+      "faq": "At least one question",
+      "title": "Title",
+      "subtitle": "Subtitle",
+      "text": "Text",
+      "buttonText": "Button text",
+      "paragraph1": "First paragraph",
+      "paragraph2": "Second paragraph",
+      "image": "Picture",
+      "products": "At least one recommended drink",
+      "html": "Text"
+    }
+  },
+  "placeholders": {
+    "hero": {
+      "title": "e.g. Welcome to our store",
+      "subtitle": "e.g. Since 2010",
+      "text": "A short description of what you do and what a visitor can find with you.",
+      "buttonText": "e.g. See our offer"
+    },
+    "featured": {
+      "title": "e.g. We recommend",
+      "buttonText": "e.g. See all"
+    },
+    "story": {
+      "title": "e.g. About us",
+      "paragraph1": "Introduce yourself: who you are, what you do and what makes you different.",
+      "paragraph2": "Invite visitors to drop by or ask for advice.",
+      "buttonText": "e.g. Visit us"
+    },
+    "seo": {
+      "title": "e.g. Store name | Drinks in Belgrade",
+      "description": "e.g. A big choice of beer, wine and spirits in Belgrade. See the drinks menu with prices and drop by.",
+      "ogTitle": "Empty: the page title is used",
+      "ogDescription": "Empty: the page description is used"
+    },
+    "info": {
+      "title": "e.g. Special offer",
+      "text": "A short text about a discount, an event, a service or anything you want to highlight.",
+      "buttonText": "e.g. Contact us"
+    }
+  },
+  "seo": {
+    "title": "SEO: Google and sharing",
+    "subtitle": "This is what Google shows in the search results for this page and what is shown when its link is shared (Viber, WhatsApp, Facebook). Write clearly and include the city and what you do.",
+    "fields": {
+      "title": "Page title (up to 70 characters)",
+      "description": "Page description (up to 160 characters)",
+      "ogTitle": "Title when shared (optional, up to 70 characters)",
+      "ogDescription": "Description when shared (optional, up to 160 characters)"
+    },
+    "ogSubtitle": "The picture shown when someone shares the link of your site.",
+    "ogSubtitlePage": "The picture shown when someone shares the link of this page. Without it, the picture of the home page is used."
+  },
+  "types": {
+    "categories": "Categories",
+    "faq": "FAQ",
+    "hero": "Hero",
+    "featured": "Recommended",
+    "story": "Story",
+    "info": "Info",
+    "text": "Text",
+    "contact": "Contact"
+  },
+  "typeHints": {
+    "categories": "Picked categories of drinks. A click on a category opens its page of the drinks menu (e.g. /karta-pica/rakija).",
+    "faq": "Questions and answers the visitors open with a click, e.g. about delivery, payment or opening hours.",
+    "hero": "The first thing a visitor sees at the top: a big title, a text and a button over the background picture.",
+    "featured": "The title of the section with drinks on the home page and the drinks it shows.",
+    "story": "The section that introduces your store: a title, two paragraphs, a button and a picture.",
+    "info": "A section that calls visitors to action (a deal, an event, a service, a message): a title, a text, a button and a picture.",
+    "text": "Free text: headings, bold and italic text, lists, quotes and links. Write here or paste text from another site or Word, the formatting stays.",
+    "contact": "The contact details (phone, Instagram, map) and the contact form, the same as at the bottom of the home page. Nothing to set: the details come from the general data of the site."
+  },
+  "section": {
+    "back": "Back to the page",
+    "delete": "Delete section",
+    "deleteTitle": "Delete the section “{{name}}”?",
+    "deleteMessage": "The section is deleted from the site together with its picture.",
+    "deleteShared": "The section is on {{count}} pages and will be deleted from all of them, together with its picture.",
+    "deleted": "The section was deleted.",
+    "shared": "This section is on the pages: {{pages}}. A change shows on all of them."
+  },
+  "content": {
+    "title": "Page sections",
+    "subtitle": "Add and arrange the content of the page. Click a section to change its text and picture.",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "show": "Show",
+    "hide": "Hide",
+    "up": "Move up",
+    "down": "Move down",
+    "edit": "Edit",
+    "remove": "Remove from the page",
+    "removed": "The section was removed from the page.",
+    "add": "Add section",
+    "added": "The section was added.",
+    "newSection": "New section",
+    "existingSection": "Or add an existing section",
+    "existingHint": "The same section can be on more pages: a change shows on all of them.",
+    "cancel": "Cancel",
+    "empty": "The page has no sections yet.",
+    "incomplete": "Something is missing"
+  },
+  "pages": {
+    "title": "Pages",
+    "add": "New page",
+    "titlePlh": "Name of the new page",
+    "create": "Create page",
+    "created": "The page was created as a draft.",
+    "draft": "draft",
+    "siteSettings": "Site settings"
+  },
+  "page": {
+    "tabs": "Parts of the page",
+    "content": "Content",
+    "seo": "SEO",
+    "settings": "Settings",
+    "statusPublished": "Published",
+    "statusDraft": "Draft",
+    "settingsTitle": "Page",
+    "title": "Page name",
+    "titlePlh": "e.g. About us",
+    "slug": "Address",
+    "slugPlh": "e.g. about-us",
+    "slugHint": "Lowercase letters, digits and dashes, e.g. about-us: the page is then at /about-us.",
+    "systemSlug": "The address of the home page and of the drinks menu does not change.",
+    "statusTitle": "Publishing the page",
+    "publishedText": "The page is on the site and in the menu.",
+    "draftText": "The page is a draft: it is not on the site until you publish it.",
+    "systemStatus": "The home page and the drinks menu are always on the site and can not be deleted.",
+    "publish": "Publish page",
+    "unpublish": "Back to draft",
+    "published": "The page was published.",
+    "unpublished": "The page is a draft again.",
+    "delete": "Delete page",
+    "deleteTitle": "Delete the page “{{title}}”?",
+    "deleteMessage": "The page is deleted from the site. Its sections stay and you can add them to another page.",
+    "deleted": "The page was deleted.",
+    "menuTitle": "Site menu",
+    "inMenu": "The page is in the main menu at the top of the site.",
+    "inFooter": "The page is not in the main menu: its link is in the footer of the site (e.g. terms of use).",
+    "menuFull": "The main menu can have at most {{max}} pages. Take one out first. Until then this page is in the footer.",
+    "menuHome": "The logo leads to the home page, so it is not in the menu.",
+    "menuAdd": "Add to the main menu",
+    "menuRemove": "Move to the footer",
+    "menuAdded": "The page was added to the main menu.",
+    "menuRemoved": "The page was moved to the footer."
+  },
+  "text": {
+    "label": "Text",
+    "required": "Write the text.",
+    "tooLong": "The text is too long (at most about 20,000 characters with formatting)."
+  }
+}

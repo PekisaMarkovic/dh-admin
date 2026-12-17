@@ -26,7 +26,7 @@ const GeneralLayout = ({ title, backButton, children }: PropsWithChildren<Props>
         <LeftMenu />
       </div>
       <MobileMenu isOpen={isMenuOpen} onClose={closeMenu} />
-      <div className="relative w-full general-layout-content general-layout-content--buttom-0 bg-light-grey-transparent">
+      <div className="relative w-full min-w-0 general-layout-content general-layout-content--buttom-0 bg-light-grey-transparent">
         <TopMenu title={title} backButton={backButton} onMenuClick={openMenu} />
         {/* the scrollbar space is always reserved, otherwise the content jumps sideways when a dropdown locks the scroll */}
         <div className={`${isScrollDisabled ? 'overflow-hidden' : 'overflow-y-scroll'} [scrollbar-gutter:stable] h-full pt-5 px-4 md:px-8`}>

@@ -17,12 +17,12 @@ toast.success = (message, options?: unknown) => {
 
   return toast(
     <ToastLinkWrapper link={link}>
-      <div className="bg-green flex gap-x-2 items-center px-4 py-2 rounded-sm border-1 border-green border-solid">
+      <div className="bg-success flex gap-x-2 items-center px-4 py-2 rounded-sm border-1 border-success border-solid">
         <ToastIcon type="Success" className="flex-shrink-0" />
         <p className="font-poppins text-white text-sm">{String(message)}</p>
       </div>
     </ToastLinkWrapper>,
-    { autoClose: opts?.autoClose ?? 1000, closeOnClick: true, progressClassName: 'bg-green', bodyClassName: 'bg-green', className: 'bg-green', closeButton: false, icon: undefined },
+    { autoClose: opts?.autoClose ?? 1000, closeOnClick: true, progressClassName: 'bg-success', bodyClassName: 'bg-success', className: 'bg-success', closeButton: false, icon: undefined },
   )
 }
 

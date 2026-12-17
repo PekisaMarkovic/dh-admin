@@ -41,7 +41,9 @@
     "seoDescription": "SEO opis (najviše 160 karaktera)",
     "pageTitle": "naziv stranice (najviše 100 karaktera)",
     "slug": "ispravnu adresu (mala slova, brojevi i crtice, najviše 100 karaktera)",
-    "productDescription": "opis (najviše 150 karaktera)"
+    "productDescription": "opis (najviše 150 karaktera)",
+    "featureCode": "kod (slova i brojevi, počinje malim slovom)",
+    "company": "kompaniju"
   },
-  "product": "Izaberite piće."
+  "product": "Izaberite artikal."
 }

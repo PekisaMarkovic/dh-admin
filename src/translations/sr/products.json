@@ -1,0 +1,96 @@
+{
+  "hiddenOnWeb": "Sakriveno na sajtu",
+  "addProduct": "Dodaj artikal",
+  "empty": "Nema pronađenih artikala.",
+  "noWarehouses": "Prvo napravite magacin.",
+  "allWarehouses": "Svi magacini",
+  "filterStock": "Stanje",
+  "allStock": "Sve zalihe",
+  "stock": {
+    "warning": "Upozorenje",
+    "critical": "Kritično"
+  },
+  "filterWarehouse": "Magacin",
+  "search": "Pretraži artikle po nazivu ili šifri..",
+  "table": {
+    "code": "Šifra",
+    "name": "Naziv",
+    "warehouse": "Magacin",
+    "price": "Cena",
+    "quantity": "Količina"
+  },
+  "lowStock": "Nema na stanju",
+  "digest": {
+    "button": "Pošalji pregled zalihe",
+    "title": "Pošalji pregled zalihe",
+    "message": "Poslati mejl sa artiklima koji su na izmaku (kritična i za upozorenje) svim zaposlenima sada?",
+    "confirm": "Pošalji",
+    "sent": "Poslato na {{recipients}} adrese: {{critical}} kritičnih, {{warning}} za upozorenje.",
+    "nothingLow": "Ništa nije na izmaku, mejl nije poslat.",
+    "noRecipients": "Nema kome da se pošalje mejl."
+  },
+  "filterCategory": "Kategorija",
+  "allCategories": "Sve kategorije",
+  "categories": {
+    "add": "Dodaj kategoriju",
+    "search": "Pretraži kategorije..",
+    "empty": "Nema pronađenih kategorija.",
+    "table": {
+      "name": "Naziv",
+      "products": "Broj artikala"
+    },
+    "addTitle": "Dodaj kategoriju",
+    "editTitle": "Izmeni kategoriju",
+    "name": "Naziv",
+    "namePlh": "npr. Pivo",
+    "deleteTitle": "Brisanje kategorije",
+    "deleteConfirm_one": "Obrisati kategoriju „{{name}}“? {{count}} artikal ostaje, samo više nije u ovoj kategoriji.",
+    "deleteConfirm_few": "Obrisati kategoriju „{{name}}“? {{count}} artikla ostaju, samo više nisu u ovoj kategoriji.",
+    "deleteConfirm_other": "Obrisati kategoriju „{{name}}“? Artikli ({{count}}) ostaju, samo više nisu u ovoj kategoriji."
+  },
+  "packaging": {
+    "owedTitle": "Ko šta duguje",
+    "typesTitle": "Artikli sa povratnom ambalažom",
+    "add": "Dodaj ambalažu",
+    "customer": "Kupac",
+    "owed": "Za vratiti",
+    "nothingOwed": "Niko ne duguje ambalažu.",
+    "empty": "Još nijedan artikal nema povratnu ambalažu.",
+    "return": "Evidentiraj vraćanje",
+    "returned": "Vraćeno komada",
+    "deleteTitle": "Uklanjanje ambalaže",
+    "deleteConfirm": "Ukloniti ambalažu za „{{name}}“? Artikal ostaje, a ono što kupci već duguju se i dalje vodi.",
+    "product": "Artikal",
+    "code": "Šifra",
+    "tabs": "Ambalaža",
+    "noResults": "Nema dugovanja za izabrani filter.",
+    "allCustomers": "Svi kupci",
+    "allProducts": "Svi artikli",
+    "variantsTitle": "Ambalaže",
+    "variant": "Ambalaža",
+    "returnable": "Povratna",
+    "yes": "Da"
+  },
+  "types": "Tipovi artikala",
+  "variant": {
+    "name": "Naziv",
+    "nameRequired": "Upišite naziv.",
+    "isReturnable": "Povratna ambalaža",
+    "productsPlh": "Izaberite artikle",
+    "package": {
+      "addTitle": "Dodaj ambalažu",
+      "editTitle": "Izmeni ambalažu",
+      "namePlh": "npr. GAJBA",
+      "products": "Artikli u ovoj ambalaži"
+    },
+    "column": "Varijanta",
+    "count": "Broj artikala",
+    "empty": "Još nema nijedne varijante.",
+    "variant": {
+      "addTitle": "Dodaj varijantu",
+      "editTitle": "Izmeni varijantu",
+      "namePlh": "npr. 0.33L",
+      "products": "Artikli sa ovom varijantom"
+    }
+  }
+}

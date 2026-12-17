@@ -11,14 +11,18 @@ export default {
       },
       colors: {
         white: '#fff',
-        green: '#0CAD80',
-        'green-transparent': '#E9FBF4',
-        'green-border': '#85D6BF',
+        // "green" is the accent of the theme (styles/general/_theme.scss)
+        green: 'rgb(var(--accent) / <alpha-value>)',
+        'green-transparent': 'rgb(var(--accent-soft) / <alpha-value>)',
+        'green-border': 'rgb(var(--accent-line) / <alpha-value>)',
+        // stays green in every theme: something is on or went well
+        success: '#0CAD80',
+        'success-transparent': 'rgb(var(--success-soft) / <alpha-value>)',
         'dark-grey': '#64748B',
         grey: '#94A3B8',
         'grey-secondary': '#475569',
         'lighy-grey': '#E2E8F0',
-        'light-grey-transparent': '#f8fafc',
+        'light-grey-transparent': 'rgb(var(--page) / <alpha-value>)',
         'light-grey-alt': '#CBD5E1',
         'light-grey-in-active': '#F3F4F6',
         black: '#334155',
@@ -60,6 +64,21 @@ export default {
         'state-info': '#0675FF',
         'state-warning': '#F17B2C',
       },
+      // surfaces and text follow the theme, text-white stays white
+      backgroundColor: {
+        white: 'rgb(var(--surface) / <alpha-value>)',
+        'lighy-grey': 'rgb(var(--line) / <alpha-value>)',
+        'light-grey-in-active': 'rgb(var(--line) / <alpha-value>)',
+      },
+      textColor: {
+        black: 'rgb(var(--ink) / <alpha-value>)',
+        'grey-secondary': 'rgb(var(--ink-soft) / <alpha-value>)',
+        'dark-grey': 'rgb(var(--ink-soft) / <alpha-value>)',
+      },
+      borderColor: {
+        'lighy-grey': 'rgb(var(--line) / <alpha-value>)',
+        'light-grey-alt': 'rgb(var(--line-strong) / <alpha-value>)',
+      },
       boxShadow: {
         'drop-down': 'rgba(64, 64, 65, 0.16) 0px 12px 24px 0px',
       },
@@ -71,7 +90,7 @@ export default {
         none: '0',
         xs: '4px',
         'xs-plus': '5px',
-        sm: '10px',
+        sm: '14px',
         md: '12px',
         large: '18px',
         xl: '23px',

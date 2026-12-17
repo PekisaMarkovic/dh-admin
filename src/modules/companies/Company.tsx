@@ -1,43 +1,89 @@
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router-dom'
 import TabBar from '@/src/components/core/navigation/TabBar'
-import Heading from '@/src/components/core/typography/Heading'
 import Paragraph from '@/src/components/core/typography/Paragraph'
-import ListPagination from '@/src/components/core/paggination/ListPagination'
 import CompanyInfoItem from '@/src/components/company/CompanyInfoItem'
-import CompanyUserRow from '@/src/components/company/CompanyUserRow'
 import InfoGridSkeleton from '@/src/components/skeleton/InfoGridSkeleton'
-import TableSkeleton from '@/src/components/skeleton/TableSkeleton'
 import DataSection from '@/src/components/section/DataSection'
-import { useCompanyQuery, useCompanyUsersQuery } from '@/src/hooks/queries/use-company-queries'
-import { usePageState } from '@/src/hooks/use-page-state'
-import { ICompanyUser } from '@/src/interfaces'
+import { useCompanyQuery } from '@/src/hooks/queries/use-company-queries'
+import { useCompanyFeaturesQuery } from '@/src/hooks/queries/use-admin-queries'
+import { useAppDispatch } from '@/src/state/redux-hooks/reduxHooks'
+import { openModal } from '@/src/state/shared/modal'
+import { ModalEnums } from '@/src/enum'
+import MainButton from '@/src/components/core/buttons/MainButton'
+import Users from '@/src/modules/users/Users'
+import CompanyFeatures from '@/src/modules/companies/CompanyFeatures'
+import CompanyData from '@/src/modules/companies/CompanyData'
+import Website from '@/src/modules/website/Website'
+import { COMPANY_DATA_TABS } from '@/src/modules/companies/company-data'
+import CompanyLogo from '@/src/components/company/CompanyLogo'
+import Products from '@/src/modules/products/Products'
+import Warehouses from '@/src/modules/warehouses/Warehouses'
+import Categories from '@/src/modules/categories/Categories'
+import Packaging from '@/src/modules/packaging/Packaging'
+import PurchaseImportHistory from '@/src/modules/purchase-import/PurchaseImportHistory'
+import { setActingCompany } from '@/src/utils/company-header'
 import { formatDate } from '@/src/utils/date'
+import { useEffect } from 'react'
 
-const NO_USERS: ICompanyUser[] = []
-
-const TABS = ['info', 'users'] as const
+// these tabs are the pages of the dashboard: everything can be changed, not only looked at
+const MANAGED: Partial<Record<string, () => JSX.Element>> = {
+  products: Products,
+  warehouses: Warehouses,
+  categories: Categories,
+  packaging: Packaging,
+  purchaseImport: PurchaseImportHistory,
+  website: Website,
+}
 
 const Company = ({ companyId }: { companyId: number }) => {
-  const { t } = useTranslation(['company', 'g'])
+  // already during the render: the tabs below ask the api right away
+  setActingCompany(companyId)
+  useEffect(() => {
+    setActingCompany(companyId)
+
+    return () => setActingCompany(null)
+  }, [companyId])
+
+  const { t } = useTranslation(['company', 'admin', 'g'])
+  const dispatch = useAppDispatch()
+  const companyQuery = useCompanyQuery(companyId)
+  const company = companyQuery.data ?? null
+  const { data: features = [] } = useCompanyFeaturesQuery(companyId)
+  const has = (code: string) => features.some((f) => f.code === code && f.isEnabled)
+  // after the company, its users and features come the tabs of what it has
+  const dataTabs = COMPANY_DATA_TABS.filter((tab) => has(tab.feature))
+  const tabs = ['info', 'users', 'features', ...dataTabs.map((tab) => tab.id), ...(has('website') ? ['website'] : [])]
   // the open tab is in the address, a refresh opens the same one
   const [params, setParams] = useSearchParams()
-  const tab = TABS.find((id) => id === params.get('tab')) ?? 'info'
-  const handleTab = (id: (typeof TABS)[number]) => setParams({ tab: id }, { replace: true })
-  const companyQuery = useCompanyQuery(companyId)
-  const [usersPage, setUsersPage] = usePageState()
-  const usersQuery = useCompanyUsersQuery(companyId, { page: usersPage })
-  const company = companyQuery.data ?? null
-  const users = usersQuery.data?.items ?? NO_USERS
+  const tab = tabs.find((id) => id === params.get('tab')) ?? 'info'
+  const handleTab = (id: string) => setParams({ tab: id }, { replace: true })
+  const Managed = MANAGED[tab]
+  const dataTab = Managed ? undefined : dataTabs.find((d) => d.id === tab)
+
+  const handleEdit = () => dispatch(openModal({ modal: ModalEnums.COMPANY, data: { company } }))
 
   if (companyQuery.isError) return <Paragraph text={t('g:errorMessage')} size="sm" />
 
   return (
     <div className="pb-8 flex flex-col">
-      <TabBar label={t('company:tabs.label')} active={tab} onChange={handleTab} tabs={TABS.map((id) => ({ id, label: t(`company:tabs.${id}`) }))} />
+      <TabBar label={t('admin:tabs.label')} active={tab} onChange={handleTab} tabs={tabs.map((id) => ({ id, label: t(`admin:tabs.${id}`) }))} />
+
+      {tab === 'info' && company && (
+        <div className="pt-4">
+          <CompanyLogo company={company} />
+        </div>
+      )}
 
       {tab === 'info' && (
-        <DataSection title={t('company:info.title')}>
+        <DataSection
+          title={t('company:info.title')}
+          element={
+            <div className="mb-6">
+              <MainButton text={t('g:button.edit')} variant="alternative" size="medium" disabled={!company} onClick={handleEdit} />
+            </div>
+          }
+        >
           {companyQuery.isPending ? (
             <InfoGridSkeleton items={8} />
           ) : (
@@ -60,32 +106,14 @@ const Company = ({ companyId }: { companyId: number }) => {
         </DataSection>
       )}
 
-      {tab === 'users' && (
-        <DataSection
-          title={t('company:users.title')}
-          subtitle={t('company:users.subtitle')}
-        >
-          {usersQuery.isPending ? (
-            <TableSkeleton columns={[1, 1, 1, 1]} rows={4} />
-          ) : (
-            <>
-              <div className="hidden md:block border-b-1 border-b-light-grey-alt border-solid px-4 pb-3 pt-2">
-                <div className="grid grid-cols-4">
-                  <Heading text={t('company:users.name')} variant="2" size="sm" color="grey" weight="medium" />
-                  <Heading text={t('company:users.email')} variant="2" size="sm" color="grey" weight="medium" />
-                  <Heading text={t('company:users.role')} variant="2" size="sm" color="grey" weight="medium" />
-                  <Heading text={t('company:users.joined')} variant="2" size="sm" color="grey" weight="medium" />
-                </div>
-              </div>
-              {users.map((u) => (
-                <CompanyUserRow key={u.userId} user={u} />
-              ))}
-              {!users.length && <Paragraph text={t('company:users.empty')} size="sm" className="mt-3" />}
-              <ListPagination page={usersPage} totalPages={usersQuery.data?.meta.totalPages ?? 1} onPageChange={setUsersPage} />
-            </>
-          )}
-        </DataSection>
+      {tab === 'users' && <Users companyId={companyId} />}
+      {tab === 'features' && <CompanyFeatures companyId={companyId} />}
+      {Managed && tabs.includes(tab) && (
+        <div className="pt-4">
+          <Managed />
+        </div>
       )}
+      {dataTab && <CompanyData key={dataTab.id} companyId={companyId} tab={dataTab} />}
     </div>
   )
 }

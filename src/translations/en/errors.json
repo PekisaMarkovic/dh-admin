@@ -90,7 +90,9 @@
     "seoDescription": "the SEO description (at most 160 characters)",
     "pageTitle": "the page name (at most 100 characters)",
     "slug": "a valid address (lowercase letters, digits and dashes, at most 100 characters)",
-    "productDescription": "a description (at most 150 characters)"
+    "productDescription": "a description (at most 150 characters)",
+    "featureCode": "a code (letters and digits, starting with a small letter)",
+    "company": "a company"
   },
-  "product": "Pick a drink."
+  "product": "Pick a product."
 }

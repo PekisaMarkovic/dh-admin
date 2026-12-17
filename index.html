@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/images/logo-letter.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>DH Admin</title>
+    <title>Stockly</title>
+    <!-- before the first paint, so that the dark theme does not flash light -->
+    <script>
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'
+    </script>
   </head>
   <body>
     <div id="root"></div>

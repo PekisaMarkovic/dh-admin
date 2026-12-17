@@ -12,7 +12,46 @@
     "bankAccount": "Tekući račun",
     "invoiceName": "Ime na fakturi",
     "noInvoiceName": "-",
-    "noPhone": "-"
+    "noPhone": "-",
+    "subtitle": "Podaci o firmi, štampaju se na predračunu.",
+    "edit": "Izmeni firmu"
+  },
+  "modal": {
+    "title": "Izmena firme",
+    "subtitle": "Ovi podaci se štampaju na predračunu (PDF).",
+    "name": "Naziv",
+    "namePlh": "npr. KNEZ BAR",
+    "street": "Ulica i broj",
+    "streetPlh": "npr. KNEZ MIHAILOVA 22",
+    "city": "Grad",
+    "cityPlh": "npr. BEOGRAD",
+    "pib": "PIB",
+    "pibPlh": "9 cifara",
+    "registrationNumber": "Matični broj",
+    "registrationNumberPlh": "8 cifara",
+    "phone": "Telefon",
+    "phonePlh": "npr. +381 11 123 456 (nije obavezno)",
+    "bankAccount": "Tekući račun",
+    "bankAccountPlh": "npr. 160600000012345678",
+    "invoiceName": "Ime na fakturi",
+    "invoiceNamePlh": "Milutin Milutinović",
+    "saved": "Podaci o firmi su sačuvani."
+  },
+  "invite": {
+    "title": "Pozovi korisnika",
+    "subtitle": "Osoba dobija e-poštu sa linkom za završetak registracije.",
+    "email": "E-pošta",
+    "emailPlh": "Unesite e-poštu..",
+    "button": "Pošalji pozivnicu",
+    "sent": "Pozivnica je poslata.",
+    "company": "Kompanija"
+  },
+  "create": "Nova kompanija",
+  "logo": {
+    "title": "Logo",
+    "subtitle": "Vide ga korisnici kompanije u meniju i tabu dashboarda.",
+    "uploaded": "Logo je sačuvan.",
+    "removed": "Logo je obrisan."
   },
   "users": {
     "title": "Korisnici",
@@ -21,11 +60,111 @@
     "email": "E-pošta",
     "role": "Uloga",
     "joined": "Pridružio se",
-    "empty": "Još nema korisnika."
+    "empty": "Još nema korisnika.",
+    "addEmployee": "Dodaj zaposlenog"
+  },
+  "invitations": {
+    "title": "Pozivnice",
+    "subtitle": "Sve poslate pozivnice.",
+    "email": "E-pošta",
+    "status": "Status",
+    "sentAt": "Poslata",
+    "expiresAt": "Ističe",
+    "empty": "Još nema pozivnica.",
+    "pending": "Na čekanju",
+    "accepted": "Prihvaćena",
+    "expired": "Istekla",
+    "resend": "Pošalji ponovo",
+    "resent": "Pozivnica je ponovo poslata na {{email}}."
   },
   "tabs": {
     "label": "Delovi stranice firme",
     "info": "Kompanija",
-    "users": "Korisnici"
+    "users": "Korisnici",
+    "invitations": "Pozivnice",
+    "features": "Funkcionalnosti"
+  },
+  "features": {
+    "title": "Vaš paket",
+    "subtitle": "Uzmite samo ono što vam treba, a ostalo dodajte kad zatreba.",
+    "includes": "Uz ovo dobijate i: {{names}}",
+    "active": "Aktivno",
+    "requested": "Zahtev poslat",
+    "upgrade": "Zatraži nadogradnju",
+    "sent": "Zahtev za nadogradnju je poslat.",
+    "names": {
+      "warehouses": "Magacini",
+      "categories": "Kategorije",
+      "products": "Artikli",
+      "proformas": "Predračuni i kupci",
+      "packaging": "Ambalaža",
+      "purchaseImport": "Uvoz nabavke",
+      "website": "Web sajt",
+      "orders": "Porudžbine",
+      "drinks": "Pića"
+    },
+    "descriptions": {
+      "warehouses": "Zalihe po magacinima.",
+      "categories": "Grupisanje pića po kategorijama.",
+      "products": "Lista artikala, cene, zalihe i upozorenja.",
+      "proformas": "Predračuni, kupci i statistika prodaje.",
+      "packaging": "Praćenje povratne ambalaže po kupcima.",
+      "purchaseImport": "Unos nabavke iz fajla ili slike uz pomoć AI.",
+      "website": "Vaš sajt sa kartom pića.",
+      "orders": "Posetioci sajta mogu da naruče.",
+      "drinks": "Poseban tip artikala za pića."
+    },
+    "allActive": "Koristite sve što nudimo.",
+    "count": "Aktivno {{active}} od {{total}}",
+    "available": "Dostupno za nadogradnju",
+    "yours": "Vaše funkcionalnosti",
+    "requestedHint": "Zahtev je poslat, javićemo vam se.",
+    "highlights": {
+      "warehouses": [
+        "Više magacina za jednu firmu",
+        "Podrazumevani magacin za brži unos",
+        "Zalihe odvojene po magacinu"
+      ],
+      "categories": [
+        "Pregledna lista po vrstama",
+        "Filter na karti pića na sajtu",
+        "Jedno piće u više kategorija"
+      ],
+      "products": [
+        "Cene, šifre i slike artikala",
+        "Varijante: litraža, pakovanje...",
+        "Upozorenja kad zaliha padne"
+      ],
+      "proformas": [
+        "Predračun u PDF-u za par klikova",
+        "Zalihe se same umanjuju",
+        "Ko je platio, a ko vam duguje"
+      ],
+      "packaging": [
+        "Koliko ambalaže duguje koji kupac",
+        "Evidencija vraćene ambalaže",
+        "Dug se računa sam iz predračuna"
+      ],
+      "purchaseImport": [
+        "Slikajte račun dobavljača",
+        "AI prepoznaje artikle i količine",
+        "Proverite pa jednim klikom upišite"
+      ],
+      "website": [
+        "Stranice i sekcije uređujete sami",
+        "Karta pića se puni iz vaše liste",
+        "Podešavanja za Google (SEO)"
+      ],
+      "orders": [
+        "Kupci naručuju preko sajta",
+        "Mejl vama i kupcu za svaku porudžbinu",
+        "Statusi od prijema do isporuke"
+      ],
+      "drinks": [
+        "Litraža i pakovanje u nazivu",
+        "Praćenje povratnih boca",
+        "Karta pića na sajtu"
+      ]
+    }
   }
 }

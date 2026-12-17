@@ -1,5 +1,6 @@
-import { QueryCache, QueryClient } from '@tanstack/react-query'
+import { QueryCache, QueryClient, hashKey } from '@tanstack/react-query'
 import i18n from 'i18next'
+import { getActingCompany } from '@/src/utils/company-header'
 import customToast from '@/src/components/core/toast/CustomToast'
 import { getApiErrorMessage } from '@/src/utils/api-error'
 
@@ -21,6 +22,8 @@ export const queryClient = new QueryClient({
   }),
   defaultOptions: {
     queries: {
+      // the same list of two companies is two different things
+      queryKeyHashFn: (key) => `${getActingCompany()}:${hashKey(key)}`,
       staleTime: MINUTE,
       gcTime: 10 * MINUTE,
       retry: 1,

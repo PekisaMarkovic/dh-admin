@@ -1,0 +1,56 @@
+{
+  "warehouse": "Warehouse",
+  "warehousePlh": "Select a warehouse",
+  "upload": "Upload document",
+  "reading": "Reading the document: {{name}}..",
+  "noWarehouses": "Create a warehouse first.",
+  "modal": {
+    "subtitle": "{{warehouse}} · {{user}} · {{date}}",
+    "onDocument": "On the document",
+    "product": "Product in the warehouse",
+    "quantity": "Quantity",
+    "pickProduct": "Select a product",
+    "skip": "Skip",
+    "include": "Restore",
+    "ready": "Ready to add: {{count}}",
+    "apply": "Add to stock ({{count}})",
+    "close": "Close",
+    "nothingFound": "No products were found on the document.",
+    "failed": "The document could not be read.",
+    "openFile": "Open the document",
+    "retry": "Try again",
+    "allAdded": "All lines were added to the stock.",
+    "added_toast": "Added to stock: {{count}}"
+  },
+  "history": {
+    "empty": "No documents were uploaded yet.",
+    "lines": "Added {{applied}} of {{count}} lines",
+    "review": "Review",
+    "addRest": "Add the rest",
+    "status": {
+      "parsing": "Reading",
+      "parsed": "Waiting for a check",
+      "partial": "Partly added",
+      "applied": "Added to stock",
+      "failed": "Failed"
+    },
+    "search": "Search by the name of the document..",
+    "noResults": "No documents match the search.",
+    "table": {
+      "document": "Document",
+      "date": "Date",
+      "lines": "Added",
+      "status": "Status"
+    },
+    "deleteTitle": "Delete the document",
+    "deleteConfirm": "Are you sure you want to remove \"{{name}}\" from the history? The quantities that were already added to the stock stay."
+  },
+  "formats": "PDF, JPG or PNG up to 5 MB",
+  "tooBig": "The document is bigger than {{maxMb}} MB.",
+  "wrongType": "Only PDF, JPG, PNG and WEBP are allowed.",
+  "file": "Document",
+  "chooseFile": "Choose document",
+  "changeFile": "Change",
+  "removeFile": "Remove",
+  "fileRequired": "Choose a document."
+}

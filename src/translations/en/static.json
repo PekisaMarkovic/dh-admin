@@ -2,11 +2,20 @@
   "navigation": {
     "leftSide": {
       "title": "navigation",
-      "companies": "Companies"
+      "companies": "Companies",
+      "users": "Users",
+      "features": "Features",
+      "requests": "Requests"
     },
     "leftSidePage": {
-      "companies": "Companies"
+      "companies": "Companies",
+      "users": "Users",
+      "features": "Features",
+      "requests": "Requests"
     }
   },
-  "welcome": "Welcome, {{name}}."
+  "welcome": "Welcome, {{name}}.",
+  "landing": {
+    "tagline": "Companies, users and features in one place."
+  }
 }

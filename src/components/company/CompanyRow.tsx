@@ -5,6 +5,7 @@ import DefaultTableRowContainer from '@/src/components/table/DefaultTableRowCont
 import TableCell from '@/src/components/table/TableCell'
 import { ICompany } from '@/src/interfaces'
 import { formatDate } from '@/src/utils/date'
+import { extractFirstLetters } from '@/src/utils/string'
 
 type Props = {
   company: ICompany
@@ -17,7 +18,16 @@ const CompanyRow = ({ company, onClick }: Props) => {
   return (
     <DefaultTableRowContainer cols={4} onRowClick={onClick}>
       <TableCell isTitle label={t('company:info.name')}>
-        <ClampedText text={company.name} />
+        <div className="flex items-center gap-x-3 min-w-0">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-md border-1 border-solid border-lighy-grey">
+            {company.logoImage ? (
+              <img src={company.logoImage.url} alt="" className="h-full w-full object-contain" />
+            ) : (
+              <span className="text-xs font-bold text-black">{extractFirstLetters(company.name).slice(0, 3)}</span>
+            )}
+          </div>
+          <ClampedText text={company.name} />
+        </div>
       </TableCell>
       <TableCell label={t('company:info.city')}>
         <Paragraph text={company.city || '-'} size="sm" color="black" />

@@ -1,6 +1,6 @@
-# dh-admin
+# Stockly (dh-admin)
 
-The app of the super admins of DH: they see every company. Built like dh-dashboard, on the same API.
+The app of the super admins of Stockly: they see every company. Built like dh-dashboard, on the same API.
 
 ```sh
 cp .env.example .env

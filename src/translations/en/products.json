@@ -1,0 +1,95 @@
+{
+  "hiddenOnWeb": "Hidden on web",
+  "addProduct": "Add product",
+  "empty": "No products found.",
+  "noWarehouses": "Create a warehouse first.",
+  "allWarehouses": "All warehouses",
+  "filterStock": "Stock",
+  "allStock": "All stock",
+  "stock": {
+    "warning": "Warning",
+    "critical": "Critical"
+  },
+  "filterWarehouse": "Warehouse",
+  "search": "Search products by name or code..",
+  "table": {
+    "code": "Code",
+    "name": "Name",
+    "warehouse": "Warehouse",
+    "price": "Price",
+    "quantity": "Quantity"
+  },
+  "lowStock": "Out of stock",
+  "digest": {
+    "button": "Send stock overview",
+    "title": "Send stock overview",
+    "message": "Send the email with the products that are low (critical and warning) to all employees now?",
+    "confirm": "Send",
+    "sent": "Sent to {{recipients}} people: {{critical}} critical, {{warning}} warning.",
+    "nothingLow": "Nothing is low, no email was sent.",
+    "noRecipients": "There is nobody to send the email to."
+  },
+  "filterCategory": "Category",
+  "allCategories": "All categories",
+  "categories": {
+    "add": "Add category",
+    "search": "Search categories..",
+    "empty": "No categories found.",
+    "table": {
+      "name": "Name",
+      "products": "Products"
+    },
+    "addTitle": "Add category",
+    "editTitle": "Edit category",
+    "name": "Name",
+    "namePlh": "e.g. Beer",
+    "deleteTitle": "Delete category",
+    "deleteConfirm_one": "Delete the category “{{name}}”? {{count}} product stays, it is only no longer in this category.",
+    "deleteConfirm_other": "Delete the category “{{name}}”? The products ({{count}}) stay, they are only no longer in this category."
+  },
+  "packaging": {
+    "owedTitle": "Who owes what",
+    "typesTitle": "Products with returnable packaging",
+    "add": "Add packaging",
+    "customer": "Customer",
+    "owed": "To bring back",
+    "nothingOwed": "Nobody owes any packaging.",
+    "empty": "No product has returnable packaging yet.",
+    "return": "Record a return",
+    "returned": "Pieces brought back",
+    "deleteTitle": "Remove packaging",
+    "deleteConfirm": "Remove the packaging of “{{name}}”? The product stays, and what customers already owe is still tracked.",
+    "product": "Product",
+    "code": "Code",
+    "tabs": "Packaging",
+    "noResults": "Nothing owed for this filter.",
+    "allCustomers": "All customers",
+    "allProducts": "All products",
+    "variantsTitle": "Package types",
+    "variant": "Package",
+    "returnable": "Returnable",
+    "yes": "Yes"
+  },
+  "types": "Types of articles",
+  "variant": {
+    "name": "Name",
+    "nameRequired": "Enter a name.",
+    "isReturnable": "Returnable package",
+    "productsPlh": "Pick products",
+    "package": {
+      "addTitle": "Add package",
+      "editTitle": "Edit package",
+      "namePlh": "e.g. CRATE",
+      "products": "Products in this package"
+    },
+    "column": "Variant",
+    "count": "Products",
+    "empty": "There are no variants yet.",
+    "variant": {
+      "addTitle": "Add variant",
+      "editTitle": "Edit variant",
+      "namePlh": "e.g. 0.33L",
+      "products": "Products with this variant"
+    }
+  }
+}

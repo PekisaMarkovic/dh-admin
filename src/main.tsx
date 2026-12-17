@@ -11,6 +11,7 @@ import 'react-toastify/dist/ReactToastify.css'
 import '@/src/styles/index.scss'
 import { ToastContainer } from 'react-toastify'
 import '@/src/translations/config.ts'
+import MainModal from '@/src/components/modal'
 import GlobalLoader from '@/src/components/section/GlobalLoader'
 
 createRoot(document.getElementById('root')!).render(
@@ -20,6 +21,7 @@ createRoot(document.getElementById('root')!).render(
         <Router>
           <App />
           <ToastContainer autoClose={3000} position="top-center" hideProgressBar />
+          <MainModal />
           <GlobalLoader />
         </Router>
       </QueryClientProvider>

@@ -1,0 +1,56 @@
+// the colors of the app as variables (RGB channels, so that Tailwind can add opacity).
+// Dark by default (index.html), light after the switch in the menu
+:root {
+  --accent: 109 76 246;
+  --accent-soft: 240 237 255;
+  --accent-line: 184 170 252;
+  --page: 244 245 251;
+  --surface: 255 255 255;
+  --ink: 51 65 85;
+  --ink-soft: 71 85 105;
+  --line: 226 232 240;
+  --line-strong: 203 213 225;
+  --success-soft: 233 251 244;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --accent: 139 116 250;
+  --accent-soft: 38 33 76;
+  --accent-line: 92 76 170;
+  --page: 9 11 22;
+  --surface: 20 23 43;
+  --ink: 232 234 246;
+  --ink-soft: 178 184 204;
+  --line: 40 45 74;
+  --line-strong: 62 68 104;
+  --success-soft: 16 52 43;
+}
+
+body {
+  color: rgb(var(--ink));
+}
+
+// gradient of the primary buttons; on hover they turn into the outlined ones
+.bg-green:not(:hover) {
+  background-image: linear-gradient(135deg, #8b5cf6, #4f46e5);
+}
+
+// the menu is dark navy in both
+.app-sidebar {
+  --surface: 15 18 36;
+  --page: 36 40 70;
+  --ink: 232 234 246;
+  --ink-soft: 178 184 204;
+  --line: 40 45 74;
+  --line-strong: 62 68 104;
+
+  // the icons have their own grey fill
+  a {
+    color: rgb(var(--ink));
+
+    svg path {
+      fill: currentColor;
+    }
+  }
+}

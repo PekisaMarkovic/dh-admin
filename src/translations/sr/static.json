@@ -2,11 +2,20 @@
   "navigation": {
     "leftSide": {
       "title": "navigacija",
-      "companies": "Kompanije"
+      "companies": "Kompanije",
+      "users": "Korisnici",
+      "features": "Funkcionalnosti",
+      "requests": "Zahtevi"
     },
     "leftSidePage": {
-      "companies": "Kompanije"
+      "companies": "Kompanije",
+      "users": "Korisnici",
+      "features": "Funkcionalnosti",
+      "requests": "Zahtevi"
     }
   },
-  "welcome": "Dobrodošli, {{name}}."
+  "welcome": "Dobrodošli, {{name}}.",
+  "landing": {
+    "tagline": "Kompanije, korisnici i funkcionalnosti na jednom mestu."
+  }
 }

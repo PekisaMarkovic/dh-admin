@@ -5,6 +5,7 @@ import { store } from '@/src/state/store'
 import { queryClient } from '@/src/state/query-client'
 import { endRequest, startRequest } from '@/src/state/api-loading'
 import { removeUserData } from '@/src/state/user/authSlice'
+import { getActingCompany } from '@/src/utils/company-header'
 import { signIn } from '@/src/utils/auth'
 import { ACCESS_TOKEN, REFRESH_TOKEN, clearLocalStorageTokens, isTokenExpired } from '@/src/utils/token'
 
@@ -81,6 +82,12 @@ api.interceptors.request.use(async (config: RetriableConfig) => {
 
   if (token) {
     config.headers.set('Authorization', `Bearer ${token}`)
+  }
+
+  const companyId = getActingCompany()
+
+  if (companyId && !config.headers.has('X-Company-Id')) {
+    config.headers.set('X-Company-Id', String(companyId))
   }
 
   return config

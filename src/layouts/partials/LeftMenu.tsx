@@ -29,6 +29,13 @@ const LeftMenu = () => {
   const { user } = useAppSelector(selectAuthUser)
   const fullName = user ? `${user.firstName} ${user.lastName}` : ''
 
+  // only an attribute and storage: the styles do the rest, nothing has to render again
+  const toggleTheme = () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+    document.documentElement.dataset.theme = theme
+    localStorage.setItem('theme', theme)
+  }
+
   const handleLogout = async () => {
     try {
       await logOut()
@@ -43,7 +50,7 @@ const LeftMenu = () => {
   }
 
   return (
-    <div className="flex flex-col border-r-1 border-r-lighy-grey border-solid h-full w-full">
+    <div className="app-sidebar bg-white flex flex-col border-r-1 border-r-lighy-grey border-solid h-full w-full">
       <div className="py-8 px-5 flex flex-col gap-y-8 flex-1 overflow-y-auto">
         <div className="px-0.5 flex items-baseline">
           <Logo type="DARK" />
@@ -76,7 +83,10 @@ const LeftMenu = () => {
           </div>
           <div className="flex items-center justify-between gap-x-3">
             <LanguageSelect />
-            <IconButton label={t('g:logout')} icon={ICONS.logout} onClick={handleLogout} danger />
+            <div className="flex gap-x-2">
+              <IconButton label={t('g:theme')} icon={ICONS.theme} onClick={toggleTheme} />
+              <IconButton label={t('g:logout')} icon={ICONS.logout} onClick={handleLogout} danger />
+            </div>
           </div>
         </div>
       )}

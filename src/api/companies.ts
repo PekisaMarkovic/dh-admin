@@ -2,8 +2,9 @@ const base = 'companies'
 
 const getCompanies = () => base
 const getCompany = (id: number) => `${base}/${id}`
-const getCompanyUsers = (id: number) => `${base}/${id}/users`
 
-const CompanyApis = { getCompanies, getCompany, getCompanyUsers }
+const companyLogo = (id: number) => `${base}/${id}/logo`
+
+const CompanyApis = { getCompanies, getCompany, companyLogo }
 
 export default CompanyApis

@@ -1,6 +1,6 @@
 // green scrollbar everywhere, so it is clear that an area can be scrolled
-$scrollbar-green: #0cad80;
-$scrollbar-track: #e9fbf4;
+$scrollbar-green: rgb(var(--accent));
+$scrollbar-track: rgb(var(--accent-soft));
 
 * {
   scrollbar-width: thin;
