@@ -1,0 +1,10 @@
+{
+  "title": "Prijavite se na svoj nalog",
+  "notAllowed": "Ova aplikacija je samo za super administratore.",
+  "fields": {
+    "email": "E-pošta",
+    "emailPlh": "Unesite e-poštu..",
+    "password": "Lozinka",
+    "passwordPlh": "Unesite lozinku.."
+  }
+}

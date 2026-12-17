@@ -1,0 +1,31 @@
+{
+  "empty": "Još nema kompanija.",
+  "info": {
+    "title": "Kompanija",
+    "name": "Naziv",
+    "created": "Kreirana",
+    "street": "Ulica",
+    "city": "Grad",
+    "pib": "PIB",
+    "registrationNumber": "Matični broj",
+    "phone": "Telefon",
+    "bankAccount": "Tekući račun",
+    "invoiceName": "Ime na fakturi",
+    "noInvoiceName": "-",
+    "noPhone": "-"
+  },
+  "users": {
+    "title": "Korisnici",
+    "subtitle": "Ljudi koji pripadaju ovoj kompaniji.",
+    "name": "Ime",
+    "email": "E-pošta",
+    "role": "Uloga",
+    "joined": "Pridružio se",
+    "empty": "Još nema korisnika."
+  },
+  "tabs": {
+    "label": "Delovi stranice firme",
+    "info": "Kompanija",
+    "users": "Korisnici"
+  }
+}

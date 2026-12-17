@@ -1,0 +1,10 @@
+{
+  "title": "Sign in to your account",
+  "notAllowed": "This app is only for super admins.",
+  "fields": {
+    "email": "E-Mail",
+    "emailPlh": "Enter an e-mail..",
+    "password": "Password",
+    "passwordPlh": "Enter an password.."
+  }
+}

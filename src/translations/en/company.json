@@ -1,0 +1,31 @@
+{
+  "empty": "There are no companies yet.",
+  "info": {
+    "title": "Company",
+    "name": "Name",
+    "created": "Created",
+    "street": "Street",
+    "city": "City",
+    "pib": "Tax number (PIB)",
+    "registrationNumber": "Registration number",
+    "phone": "Phone",
+    "bankAccount": "Bank account",
+    "invoiceName": "Name on the invoice",
+    "noInvoiceName": "-",
+    "noPhone": "-"
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "People that belong to this company.",
+    "name": "Name",
+    "email": "E-Mail",
+    "role": "Role",
+    "joined": "Joined",
+    "empty": "No users yet."
+  },
+  "tabs": {
+    "label": "Parts of the company page",
+    "info": "Company",
+    "users": "Users"
+  }
+}

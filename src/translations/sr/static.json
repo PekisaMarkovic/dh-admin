@@ -1,0 +1,12 @@
+{
+  "navigation": {
+    "leftSide": {
+      "title": "navigacija",
+      "companies": "Kompanije"
+    },
+    "leftSidePage": {
+      "companies": "Kompanije"
+    }
+  },
+  "welcome": "Dobrodošli, {{name}}."
+}

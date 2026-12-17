@@ -1,0 +1,12 @@
+{
+  "navigation": {
+    "leftSide": {
+      "title": "navigation",
+      "companies": "Companies"
+    },
+    "leftSidePage": {
+      "companies": "Companies"
+    }
+  },
+  "welcome": "Welcome, {{name}}."
+}

@@ -1,0 +1,72 @@
+{
+  "button": {
+    "close": "Zatvori",
+    "signIn": "Prijavi se",
+    "signUp": "Registruj se",
+    "saveChanges": "Sačuvaj izmene",
+    "cancel": "Otkaži",
+    "okey": "U redu",
+    "addNew": "Dodaj novo",
+    "edit": "Izmeni",
+    "delete": "Obriši",
+    "next": "Dalje",
+    "upload": "Otpremi",
+    "back": "Nazad",
+    "confirm": "Potvrdi",
+    "submit": "Pošalji",
+    "or": "ili",
+    "yes": "Da",
+    "no": "Ne"
+  },
+  "fields": {
+    "maxChar": "Maks. broj karaktera: {{numberOfChars}}",
+    "maxCharError": "Prekoračen je maksimalan broj karaktera"
+  },
+  "errorMessage": "Nešto je pošlo naopako. Pokušajte ponovo kasnije.",
+  "errors": {
+    "network": "Server nije dostupan. Proverite internet vezu i pokušajte ponovo.",
+    "timeout": "Server predugo odgovara. Pokušajte ponovo.",
+    "tooLarge": "Fajl je prevelik.",
+    "status": "Zahtev nije uspeo (greška {{status}}). Pokušajte ponovo kasnije."
+  },
+  "profile": "Profil",
+  "profileSaved": "Profil je sačuvan.",
+  "saved": "Sačuvano.",
+  "deleted": "Obrisano.",
+  "logout": "Odjavi se",
+  "language": "Jezik",
+  "search": "Pretraga",
+  "roles": {
+    "superAdmin": "Super administrator",
+    "admin": "Administrator",
+    "user": "Korisnik"
+  },
+  "richText": {
+    "h2": "Naslov",
+    "h3": "Podnaslov",
+    "bold": "Podebljano",
+    "italic": "Iskošeno",
+    "underline": "Podvučeno",
+    "strike": "Precrtano",
+    "bulletList": "Lista",
+    "orderedList": "Numerisana lista",
+    "quote": "Citat",
+    "link": "Link",
+    "clear": "Ukloni formatiranje",
+    "linkPrompt": "Adresa linka (prazno uklanja link):"
+  },
+  "notifications": {
+    "title": "Obaveštenja",
+    "open": "Obaveštenja",
+    "empty": "Još nema obaveštenja.",
+    "order_new": "Nova porudžbina #{{id}} od {{fullName}} ({{total}})",
+    "order_cancelled": "Porudžbina #{{id}} ({{fullName}}) je otkazana",
+    "stock_low": "Nisko stanje: {{critical}} za nabavku, {{warning}} upozorenja ({{names}})",
+    "proforma_unpaid": "Profaktura #{{id}} za {{customerName}} ({{total}}) nije plaćena već {{days}} dana",
+    "stock_warning": "{{name}} je pri kraju: ostalo {{quantity}}",
+    "stock_critical": "{{name}} mora da se nabavi: ostalo {{quantity}}",
+    "purchase_parsed": "AI je pročitao „{{title}}”: {{lines}} stavki, proverite ih i dodajte na stanje",
+    "purchase_failed": "AI nije uspeo da pročita „{{title}}”, pokušajte ponovo ili sa jasnijom slikom",
+    "purchase_applied": "Dodato na stanje iz „{{title}}”: {{units}} kom. od {{products}} pića ({{items}})"
+  }
+}
