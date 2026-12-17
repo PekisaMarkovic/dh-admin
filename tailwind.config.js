@@ -69,6 +69,12 @@ export default {
         white: 'rgb(var(--surface) / <alpha-value>)',
         'lighy-grey': 'rgb(var(--line) / <alpha-value>)',
         'light-grey-in-active': 'rgb(var(--line) / <alpha-value>)',
+        // the light greys and tints of the copied pages, so that they work on the dark theme too
+        'grey-100': 'rgb(var(--page) / <alpha-value>)',
+        'gray-50': 'rgb(var(--page) / <alpha-value>)',
+        'gray-100': 'rgb(var(--line) / <alpha-value>)',
+        'red-transparent': 'rgb(239 68 68 / 0.15)',
+        'blue-transparent': 'rgb(59 130 246 / 0.15)',
       },
       textColor: {
         black: 'rgb(var(--ink) / <alpha-value>)',
@@ -78,6 +84,7 @@ export default {
       borderColor: {
         'lighy-grey': 'rgb(var(--line) / <alpha-value>)',
         'light-grey-alt': 'rgb(var(--line-strong) / <alpha-value>)',
+        'gray-200': 'rgb(var(--line) / <alpha-value>)',
       },
       boxShadow: {
         'drop-down': 'rgba(64, 64, 65, 0.16) 0px 12px 24px 0px',

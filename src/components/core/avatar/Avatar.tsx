@@ -15,7 +15,7 @@ const Avatar = ({ name, src, size = 'md' }: Props) => (
     {src ? (
       <img src={src} alt={name} className="h-full w-full object-cover" />
     ) : (
-      <span className="font-medium text-gray-600">{extractFirstLetters(name)}</span>
+      <span className="font-medium text-black">{extractFirstLetters(name)}</span>
     )}
   </div>
 )
